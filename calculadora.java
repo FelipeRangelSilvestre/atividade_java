@@ -20,10 +20,15 @@ public class Calculadora {
         return a / b;
     }
 
+    public static double potencia(double base, double expoente) {
+        return Math.pow(base, expoente);
+    }
+
     public static void main(String[] args) {
         System.out.println("Soma: " + somar(10, 5));
         System.out.println("Subtração: " + subtrair(10, 5));
         System.out.println("Multiplicação: " + multiplicar(10, 5));
         System.out.println("Divisão: " + dividir(10, 5));
+        System.out.println("Potência: " + potencia(2, 10));
     }
 }
